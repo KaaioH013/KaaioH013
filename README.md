@@ -35,11 +35,11 @@ Usa histórico de compra, custo e faixa de markup. As regras ficam em um arquivo
 ### Rota Real
 **Controle financeiro para motoristas que trabalham com várias plataformas.**
 
-Registra turnos, receitas e despesas e mostra o resultado por período. Está no ar; o código de produção é privado.
+Registra turnos, receitas e despesas e mostra o resultado por período. Está no ar, e o código é público para consulta, com todos os direitos reservados.
 
 `Next.js` `TypeScript` `Supabase` `PWA`
 
-[**Abrir a aplicação →**](https://rotareal.csaanalytics.com.br/) · [Ver o case](./portfolio/rota-real/README.md)
+[**Abrir a aplicação →**](https://rotareal.csaanalytics.com.br/) · [Ver o código](https://github.com/KaaioH013/rota-real) · [Ver o case](./portfolio/rota-real/README.md)
 
 ### TranscritorSAJ
 **Transforma áudios de WhatsApp em texto revisável para certificação de mandados.**
