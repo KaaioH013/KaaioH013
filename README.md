@@ -1,106 +1,66 @@
-<div align="center">
-
 # Caio Santana
 
-### Comercial, dados e IA aplicados a problemas de negócio
+### Coordenador comercial que constrói as ferramentas da própria operação
 
-Construo ferramentas para transformar rotinas operacionais em informação e ação.
+Trabalho com vendas B2B industriais e desenvolvo sistemas para precificar, acompanhar carteira e tirar trabalho manual do time comercial.
 
-**Python · SQL · Automação · Aplicações web · IA aplicada**
+**SalesOps · Python · SQL · TypeScript · Automação**
 
-[LinkedIn](https://www.linkedin.com/in/caio-santana-3443a3189/) · [Contato por e-mail](mailto:hrs.caio@hotmail.com)
-
-Araraquara, SP · Experiência em operações comerciais B2B industriais
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/caio-santana-3443a3189/) · [hrs.caio@hotmail.com](mailto:hrs.caio@hotmail.com) · Araraquara, SP
 
 ---
 
-## Negócio e tecnologia na mesma conversa
+## Projetos principais
 
-Sou coordenador comercial e desenvolvo soluções para problemas que conheço na operação: consolidar vendas, analisar cotações, consultar preços e organizar informações para a tomada de decisão.
+### SalesOps Industrial Demo
+**Operação comercial B2B em um só sistema: clientes, pipeline, cotações, pedidos e indicadores.**
 
-Minha experiência comercial orienta o desenvolvimento: entender quem vai usar, quais dados precisa consultar e como a ferramenta se encaixa na rotina. Neste portfólio, reúno aplicações web, automações em Python e projetos de IA aplicada.
+Cada perfil (administrador, gerente e vendedor) tem o próprio nível de acesso, controlado no servidor. A base é sintética.
 
-## Comece por estes projetos
+`Next.js` `TypeScript` `Turso/libSQL` `Drizzle` `Auth.js`
 
-### 01 · SalesOps Industrial Demo
-**Aplicação web para demonstrar uma operação comercial B2B.**
+[**Ver o projeto →**](https://github.com/KaaioH013/SalesOps-Industrial-Demo)
 
-Reúne dashboard, clientes e registro de atividades em uma aplicação com perfis de administrador, gerente e vendedor. Demonstra como organizar a informação comercial e controlar o acesso de cada perfil.
+### Precificador
+**Preço sugerido por cliente e produto, com a regra que o definiu e o desconto máximo.**
 
-- **Competências:** desenvolvimento full stack, modelagem de dados e autorização no servidor.
-- **Tecnologias:** Next.js · TypeScript · Turso/libSQL · Drizzle · Auth.js.
-- **Para explorar:** instruções de execução local, base sintética e usuários de demonstração no repositório.
+Usa histórico de compra, custo e faixa de markup. As regras ficam em um arquivo de configuração e têm testes automatizados. Todos os valores são fictícios.
 
-[![Prévia do dashboard SalesOps com dados sintéticos](https://raw.githubusercontent.com/KaaioH013/SalesOps-Industrial-Demo/main/docs/portfolio/images/dashboard-demo.png)](https://github.com/KaaioH013/SalesOps-Industrial-Demo)
+`Python` `FastAPI` `SQLite` `pytest`
 
-<sub>Prévia da demonstração pública com dados sintéticos.</sub>
+[![Tela do Precificador com dados fictícios](https://raw.githubusercontent.com/KaaioH013/precificador/main/docs/tela.png)](https://github.com/KaaioH013/precificador)
 
-[**Conhecer o projeto →**](https://github.com/KaaioH013/SalesOps-Industrial-Demo)
+[**Ver o projeto →**](https://github.com/KaaioH013/precificador)
 
-### 02 · Rota Real
-**PWA para controle financeiro e operacional de motoristas.**
+### Rota Real
+**Controle financeiro para motoristas que trabalham com várias plataformas.**
 
-Permite registrar turnos, plataformas, receitas e despesas e acompanhar indicadores por período. O projeto demonstra produto de ponta a ponta: definição do problema, modelagem relacional, autenticação, regras de negócio e deploy.
+Registra turnos, receitas e despesas e mostra o resultado por período. Está no ar; o código de produção é privado.
 
-- **Competências:** produto SaaS, banco relacional, autenticação, filtros por período e experiência mobile-first.
-- **Tecnologias:** Next.js · React · TypeScript · Tailwind CSS · Supabase · Vercel.
-- **Para explorar:** aplicação online com dados de demonstração; o código-fonte de produção permanece privado.
+`Next.js` `TypeScript` `Supabase` `PWA`
 
-[**Abrir a aplicação →**](https://rotareal.csaanalytics.com.br/) · [**Ver case técnico →**](./portfolio/rota-real/README.md)
+[**Abrir a aplicação →**](https://rotareal.csaanalytics.com.br/) · [Ver o case](./portfolio/rota-real/README.md)
 
-### 03 · Gerador de relatórios comerciais
-**De uma planilha de vendas a relatórios PDF e HTML.**
+### TranscritorSAJ
+**Transforma áudios de WhatsApp em texto revisável para certificação de mandados.**
 
-Consolida indicadores, comparações entre períodos e verificações de qualidade dos dados. O foco é apoiar a preparação de análises comerciais a partir de arquivos Excel.
+Aplicativo para Windows com transcrição por API ou no próprio computador.
 
-- **Competências:** tratamento de dados, indicadores comerciais e geração de documentos.
-- **Tecnologias:** Python · pandas · CustomTkinter · Jinja2 · WeasyPrint.
-- **Para explorar:** arquivo Excel de exemplo e instruções de execução no repositório.
+`Python` `Whisper` `Groq API` `PyInstaller`
 
-[![Prévia ilustrativa de relatório com dados fictícios](https://raw.githubusercontent.com/KaaioH013/sales-report-generator/main/screenshots/01-relatorio-periodo-demo.png)](https://github.com/KaaioH013/sales-report-generator)
+[**Ver o projeto →**](https://github.com/KaaioH013/TranscritorSAJ)
 
-<sub>Prévia ilustrativa do portfólio, produzida em HTML com dados fictícios. Os valores não representam resultados profissionais nem uma medição de impacto.</sub>
+## Outros trabalhos
 
-[**Conhecer o projeto →**](https://github.com/KaaioH013/sales-report-generator)
-
-### 04 · TranscritorSAJ
-**Transcrição de áudio voltada à rotina de certificação de mandados.**
-
-Aplicação desktop para transformar áudios em texto que pode ser revisado e utilizado no fluxo de trabalho do SAJ. Explora transcrição via API e processamento local com Whisper.
-
-- **Competências:** integração de IA, processamento de áudio e distribuição de software desktop.
-- **Tecnologias:** Python · Groq API · Whisper · PyInstaller.
-- **Para explorar:** instalação, configuração dos motores e instruções de uso no repositório.
-
-[**Conhecer o projeto →**](https://github.com/KaaioH013/TranscritorSAJ)
-
-## Outras soluções
-
-| Projeto | Aplicação | Tecnologias |
+| Projeto | O que resolve | Tecnologias |
 | --- | --- | --- |
-| [Analisador de cotações](./portfolio/quote-analyzer/README.md) | Consulta de orçamentos, análise de markup e exportação para Excel | Python · PySide6 · SQL Server |
-| [API de precificação](https://github.com/KaaioH013/precificador) | Consulta de preços a partir de um cache alimentado por ETL | FastAPI · SQLite · SQL Server |
-| [Relatório comercial diário](https://github.com/KaaioH013/daily-commercial-report) | Indicadores em HTML e envio por e-mail | Python · Outlook/SMTP |
-| [Consulta de CNPJ](https://github.com/KaaioH013/consulta-cnpj) | Interface para consulta de informações cadastrais | React · TypeScript · Vite |
-| [Motion Ads](https://github.com/KaaioH013/motion-ads) | Geração programática de anúncios verticais com narrativa, voz, legendas e motion design | Remotion · React · TypeScript |
-| [AutoDistribuidor PCP](./portfolio/auto-distribuidor/README.md) | Distribuição inteligente de PVs com score de complexidade, regras operacionais e monitoramento de NF | Python · SQL Server · CustomTkinter |
-
-## Ferramentas que uso
-
-| Área | Tecnologias |
-| --- | --- |
-| Dados e integração | Python, SQL Server, pandas, pyodbc, SQLite, ETL |
-| Aplicações e APIs | FastAPI, React, Next.js, TypeScript |
-| Interfaces e relatórios | PySide6, CustomTkinter, Jinja2, WeasyPrint |
-| IA e automação | APIs de IA, Whisper, Playwright |
-| Desenvolvimento | Git, PyInstaller, testes automatizados |
+| [Analisador de cotações](./portfolio/quote-analyzer/README.md) | Aponta itens com risco de margem em um orçamento (case; código privado) | Python · PySide6 · SQL Server |
+| [AutoDistribuidor PCP](./portfolio/auto-distribuidor/README.md) | Divide pedidos entre a equipe conforme o esforço real (case; código privado) | Python · SQL Server · CustomTkinter |
+| [Consulta de CNPJ](https://github.com/KaaioH013/consulta-cnpj) | Valida o cadastro do cliente antes do pedido | React · TypeScript |
+| [Motion Ads](https://github.com/KaaioH013/motion-ads) | Gera anúncios verticais a partir de um briefing | Remotion · React · TypeScript |
 
 ## Vamos conversar
 
-Tenho interesse em projetos e oportunidades que conectem **operação comercial, automação, dados e IA aplicada**.
+Busco oportunidades e projetos em **SalesOps, RevOps e automação comercial**.
 
-[**LinkedIn**](https://www.linkedin.com/in/caio-santana-3443a3189/) · [**hrs.caio@hotmail.com**](mailto:hrs.caio@hotmail.com)
-
-<sub>Os exemplos demonstrativos devem ser utilizados com dados sintéticos. Integrações com ambientes reais exigem configuração e autorização próprias.</sub>
+[LinkedIn](https://www.linkedin.com/in/caio-santana-3443a3189/) · [hrs.caio@hotmail.com](mailto:hrs.caio@hotmail.com)
