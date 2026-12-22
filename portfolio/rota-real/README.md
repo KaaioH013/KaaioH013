@@ -2,7 +2,7 @@
 
 PWA para motoristas acompanharem turnos, receitas e despesas de diferentes plataformas em um único lugar.
 
-[**Abrir a aplicação online →**](https://rotareal.csaanalytics.com.br/)
+[**Abrir a aplicação online →**](https://rotareal.csaanalytics.com.br/) · [Ver o código](https://github.com/KaaioH013/rota-real)
 
 ![Tela inicial do Rota Real](./landing.png)
 
@@ -36,7 +36,7 @@ O fluxo foi modelado em torno de um turno aberto por usuário, permitindo regist
 
 ## Escopo e privacidade
 
-Este repositório é uma vitrine pública. As imagens usam dados sintéticos e não contêm credenciais, e-mails ou informações de clientes. O código-fonte e a configuração do ambiente de produção permanecem em um repositório privado.
+As imagens usam dados sintéticos e não contêm credenciais, e-mails ou informações de clientes. O [código-fonte](https://github.com/KaaioH013/rota-real) é público para consulta, com todos os direitos reservados. A configuração do ambiente de produção é privada.
 
 ## Status
 
